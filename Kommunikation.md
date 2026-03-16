@@ -1,0 +1,2 @@
+Vi använde oss av githubs egna project för att hålla koll på vad vi behövde göra.
+Vi la upp uppgifter och vem som hade hand om uppgiften och hade en discord grupp för att kommunicera med varandra om projektets gång och om någon behöver hjälp.
